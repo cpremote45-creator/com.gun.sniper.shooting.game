@@ -7,6 +7,13 @@
       "storeUrl": "https://www.amazon.com/Real-Crime-Theft-Shooting-Action/dp/B0FY8FFCZR",
       "rewardedVideoURL": "https://files.catbox.moe/lajkl3.mp4"
     },
+    {
+      "name": "Midnight Car Racing OL",
+      "packageName": "com.car.racing.midnight.dts",
+      "targetAsin": "B0GX34M692",
+      "storeUrl": "https://www.amazon.com/Miami-Midnight-Car-Racing-Simulator/dp/B0GX34M692",
+      "rewardedVideoURL": "https://files.catbox.moe/57k2jn.mp4"
+    },
    {
       "name": "Superhero Car Racing OL",
       "packageName": "com.dts.open.world.fight.brainrot",
